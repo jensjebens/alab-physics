@@ -7,13 +7,19 @@ over "root" (
     prepend apiSchemas = ["PhysicsRigidBodyAPI"]
 )
 {
-    over "GEO_PROXY"
+    over "GEO"
     {
-        over "mesh" (
+        over "allPlugsSet_hrc"
+    {
+        over "plugD_M_hrc"
+    {
+        over "plugDPart01_M_geo" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
+            uniform token physics:approximation = "convexDecomposition"
         }
+    }
+    }
     }
 }

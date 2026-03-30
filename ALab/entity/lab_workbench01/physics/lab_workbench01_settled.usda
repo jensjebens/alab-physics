@@ -1,0 +1,1226 @@
+#usda 1.0
+(
+    defaultPrim = "root"
+)
+
+over "root"
+{
+    over "camera01"
+    {
+        over "decor_tripod_head01_0002"
+        {
+            double3 xformOp:translate = (-221.6699981689453, 118.10913848876953, 30.89000129699707)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_camera02_0001"
+        {
+            double3 xformOp:translate = (-221.3000030517578, 121.31116485595703, 30.15999984741211)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+    over "shelf01"
+    {
+        over "chemistry_bottle01_0004"
+        {
+            double3 xformOp:translate = (-3.440000057220459, 128.41000366210938, -36.81999969482422)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle01_0005"
+        {
+            double3 xformOp:translate = (-17.729999542236328, 128.40000915527344, -30.25)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle01_0007"
+        {
+            double3 xformOp:translate = (-21.889999389648438, 128.40000915527344, -37.63999938964844)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle01_0011"
+        {
+            double3 xformOp:translate = (-48.7400016784668, 128.40000915527344, -40.209999084472656)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle01_0012"
+        {
+            double3 xformOp:translate = (-71.0, 128.40000915527344, -35.099998474121094)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle02_0006"
+        {
+            double3 xformOp:translate = (-38.869998931884766, 128.5244598388672, -37.880001068115234)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle02_0009"
+        {
+            double3 xformOp:translate = (-35.209999084472656, 128.34445190429688, -29.799999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle02_0010"
+        {
+            double3 xformOp:translate = (-53.540000915527344, 128.34445190429688, -29.799999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle02_0011"
+        {
+            double3 xformOp:translate = (-63.33000183105469, 128.4344482421875, -37.2599983215332)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0009"
+        {
+            double3 xformOp:translate = (-8.449999809265137, 128.45346069335938, -33.15999984741211)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0010"
+        {
+            double3 xformOp:translate = (-44.310001373291016, 128.72637939453125, -35.70000076293945)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0011"
+        {
+            double3 xformOp:translate = (-41.5, 128.3534698486328, -27.299999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0012"
+        {
+            double3 xformOp:translate = (-66.12000274658203, 128.4234619140625, -29.299999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0013"
+        {
+            double3 xformOp:translate = (-59.470001220703125, 128.41346740722656, -28.799999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0014"
+        {
+            double3 xformOp:translate = (-12.960000038146973, 128.4334716796875, -36.869998931884766)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0015"
+        {
+            double3 xformOp:translate = (-53.72999954223633, 128.45346069335938, -36.25)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_bottle03_0016"
+        {
+            double3 xformOp:translate = (-8.449999809265137, 128.45346069335938, -33.15999984741211)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_microscope01_0001"
+        {
+            double3 xformOp:translate = (3.5299999713897705, 126.79801940917969, -31.23999786376953)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_test_tube02_0020"
+        {
+            double3 xformOp:translate = (-127.17265319824219, 128.00086975097656, -31.93631362915039)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_test_tube03_0022"
+        {
+            double3 xformOp:translate = (-126.58587646484375, 132.0416717529297, -27.767677307128906)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "chemistry_test_tube03_0023"
+        {
+            double3 xformOp:translate = (-124.42076110839844, 146.4464111328125, -36.742958068847656)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_book_open02_0001"
+        {
+            double3 xformOp:translate = (-85.88999938964844, 154.0352783203125, -38.470001220703125)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_clip01_0001"
+        {
+            double3 xformOp:translate = (-104.68000030517578, 123.4019546508789, -30.549999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_clip01_0002"
+        {
+            double3 xformOp:translate = (-93.87000274658203, 122.59194946289062, -30.549999237060547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_glass01_0002"
+        {
+            double3 xformOp:translate = (-137.39999389648438, 128.46116638183594, -26.940000534057617)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_mug_coffee03_0001"
+        {
+            double3 xformOp:translate = (-129.11465454101562, 127.82833099365234, -33.03839874267578)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notea01_0001"
+        {
+            double3 xformOp:translate = (-57.7599983215332, 119.12322235107422, -21.209999084472656)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_noteb01_0001"
+        {
+            double3 xformOp:translate = (-74.9000015258789, 117.4996566772461, -21.139999389648438)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notec02_0002"
+        {
+            double3 xformOp:translate = (-75.52999877929688, 160.4403533935547, -41.5)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notef06_0002"
+        {
+            double3 xformOp:translate = (-98.76000213623047, 159.08668518066406, -40.41999816894531)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notef08_0002"
+        {
+            double3 xformOp:translate = (-82.10533142089844, 142.2230682373047, -23.419464111328125)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_noteh01_0001"
+        {
+            double3 xformOp:translate = (-99.74420928955078, 113.75545501708984, -29.551462173461914)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_string01_0001"
+        {
+            double3 xformOp:translate = (-63.55906677246094, 119.27095794677734, -31.918691635131836)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "furniture_lbracket01_0001"
+        {
+            double3 xformOp:translate = (0.0, 125.70917510986328, -44.63999938964844)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "furniture_parts_cabinet02_0002"
+        {
+            double3 xformOp:translate = (-89.709716796875, 128.4041748046875, -32.56011962890625)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "stationary_pencil01_0007"
+        {
+            double3 xformOp:translate = (-126.84111785888672, 158.85621643066406, -32.736629486083984)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0049"
+        {
+            double3 xformOp:translate = (-27.100000381469727, 130.007568359375, -42.54999923706055)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0050"
+        {
+            double3 xformOp:translate = (-31.299999237060547, 129.97755432128906, -37.040000915527344)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0052"
+        {
+            double3 xformOp:translate = (-35.4900016784668, 129.97756958007812, -41.029998779296875)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0053"
+        {
+            double3 xformOp:translate = (-33.02000045776367, 129.97756958007812, -40.310001373291016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0072"
+        {
+            double3 xformOp:translate = (-57.25, 130.007568359375, -39.560001373291016)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_washer01_0019"
+        {
+            double3 xformOp:translate = (-35.33000183105469, 129.10794067382812, -24.860000610351562)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_washer01_0021"
+        {
+            double3 xformOp:translate = (-70.18000030517578, 129.1879425048828, -35.9900016784668)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+    over "shelf02"
+    {
+        over "chemistry_beaker02_0003"
+        {
+            double3 xformOp:translate = (101.43000030517578, 107.0776596069336, -26.229999542236328)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_helmet_head01_0001"
+        {
+            double3 xformOp:translate = (150.4600067138672, 107.26451110839844, -24.51000213623047)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notef01_0002"
+        {
+            double3 xformOp:translate = (56.689998626708984, 108.04080200195312, -32.20000076293945)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_noteg01_0001"
+        {
+            double3 xformOp:translate = (101.1163101196289, 103.584716796875, -20.916521072387695)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notei01_0001"
+        {
+            double3 xformOp:translate = (82.64047241210938, 106.7784652709961, -20.975791931152344)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "decor_paper_notek01_0002"
+        {
+            double3 xformOp:translate = (62.739933013916016, 107.82713317871094, -28.268098831176758)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_spoolrack_0001"
+        {
+            double3 xformOp:translate = (97.1995849609375, 96.78353118896484, -30.11066246032715)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool01_0006"
+        {
+            double3 xformOp:translate = (131.05111694335938, 98.40545654296875, -29.45431137084961)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool02_0002"
+        {
+            double3 xformOp:translate = (119.7406997680664, 99.68067169189453, -30.061147689819336)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool04_0001"
+        {
+            double3 xformOp:translate = (77.71279907226562, 98.4605484008789, -29.668718338012695)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool05_0001"
+        {
+            double3 xformOp:translate = (124.82080078125, 98.1866683959961, -22.45874786376953)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool05_0002"
+        {
+            double3 xformOp:translate = (73.7686996459961, 101.10408782958984, -35.40348815917969)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool06_0001"
+        {
+            double3 xformOp:translate = (122.65018463134766, 98.04592895507812, -21.7545223236084)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_wire_spool06_0003"
+        {
+            double3 xformOp:translate = (72.28336334228516, 99.4634017944336, -33.725425720214844)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "furniture_blackboard01_0001"
+        {
+            double3 xformOp:translate = (63.77000045776367, 131.701171875, -40.029998779296875)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0051"
+        {
+            double3 xformOp:translate = (95.83999633789062, 108.8277359008789, -48.06999969482422)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0068"
+        {
+            double3 xformOp:translate = (120.6500015258789, 108.67765808105469, -33.84000015258789)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0069"
+        {
+            double3 xformOp:translate = (171.1300048828125, 108.79766845703125, -30.31999969482422)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0070"
+        {
+            double3 xformOp:translate = (166.94000244140625, 108.79766845703125, -34.31999969482422)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_screw01_0071"
+        {
+            double3 xformOp:translate = (169.41000366210938, 108.79766082763672, -33.599998474121094)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_washer01_0020"
+        {
+            double3 xformOp:translate = (82.91999816894531, 108.00794219970703, -44.4900016784668)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "tool_washer01_0027"
+        {
+            double3 xformOp:translate = (117.7699966430664, 107.85794830322266, -33.369998931884766)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "toy_box02_0001"
+        {
+            double3 xformOp:translate = (116.58999633789062, 107.42137908935547, -36.540000915527344)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "toy_box03_0002"
+        {
+            double3 xformOp:translate = (129.75999450683594, 113.20991516113281, -26.770000457763672)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "toy_fun_coil_0001"
+        {
+            double3 xformOp:translate = (168.41693115234375, 106.94821166992188, -28.57860565185547)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+    over "wall_dressing01"
+    {
+        over "electronics_powerpoint01_0002"
+        {
+            double3 xformOp:translate = (156.61000061035156, 187.7213134765625, -44.689998626708984)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_powerpoint01_0005"
+        {
+            double3 xformOp:translate = (13.399998664855957, 114.83134460449219, -44.75)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_powerpoint01_0006"
+        {
+            double3 xformOp:translate = (174.37081909179688, 104.68466186523438, -44.80711364746094)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "electronics_powerpoint01_0007"
+        {
+            double3 xformOp:translate = (155.74913024902344, 104.74638366699219, -44.732810974121094)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+        over "toy_curly_surgery_0001"
+        {
+            double3 xformOp:translate = (118.44000244140625, 158.41273498535156, -44.25)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+    over "workbench01"
+    {
+        over "benchtop01"
+        {
+            over "book_magazine01_0004"
+            {
+                double3 xformOp:translate = (-143.91012573242188, 101.45011901855469, -36.283721923828125)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0021"
+            {
+                double3 xformOp:translate = (-124.29256439208984, 101.1558837890625, -43.740535736083984)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_book_open01_0001"
+            {
+                double3 xformOp:translate = (-133.0469970703125, 102.47804260253906, 22.931875228881836)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_clip01_0004"
+            {
+                double3 xformOp:translate = (-145.52207946777344, 104.05213165283203, -3.2138731479644775)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_glass01_0001"
+            {
+                double3 xformOp:translate = (-186.6999969482422, 104.03141021728516, -19.889999389648438)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notea02_0002"
+            {
+                double3 xformOp:translate = (-160.46937561035156, 138.82424926757812, 16.33707618713379)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noteb03_0003"
+            {
+                double3 xformOp:translate = (-169.7460174560547, 136.6376953125, 6.675582408905029)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef02_0001"
+            {
+                double3 xformOp:translate = (-152.47999572753906, 117.9476318359375, -18.530000686645508)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef06_0001"
+            {
+                double3 xformOp:translate = (-137.65228271484375, 105.35719299316406, 34.679443359375)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef07_0001"
+            {
+                double3 xformOp:translate = (-140.1029052734375, 105.79794311523438, 33.25441360473633)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef09_0001"
+            {
+                double3 xformOp:translate = (-152.90896606445312, 195.93765258789062, 18.914012908935547)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noteo01_0001"
+            {
+                double3 xformOp:translate = (-195.4600067138672, 125.04472351074219, -22.280000686645508)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_pitch_experiment01_0001"
+            {
+                double3 xformOp:translate = (-177.20562744140625, 113.74732208251953, -12.033114433288574)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil01_0005"
+            {
+                double3 xformOp:translate = (-153.89967346191406, 103.73135375976562, 24.607297897338867)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil02_0004"
+            {
+                double3 xformOp:translate = (-167.25845336914062, 104.72960662841797, 21.516637802124023)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil03_0006"
+            {
+                double3 xformOp:translate = (-140.7391815185547, 103.5311508178711, 25.980850219726562)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_retro_plug02_0002"
+            {
+                double3 xformOp:translate = (-210.68702697753906, 106.63440704345703, -38.93607711791992)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0058"
+            {
+                double3 xformOp:translate = (-162.2815704345703, 103.22643280029297, -18.190263748168945)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0061"
+            {
+                double3 xformOp:translate = (-139.3112030029297, 102.90007781982422, -37.578128814697266)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "benchtop02"
+        {
+            over "chemistry_beaker01_0001"
+            {
+                double3 xformOp:translate = (15.218301773071289, 99.2827377319336, -31.65450668334961)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker02_0001"
+            {
+                double3 xformOp:translate = (20.6299991607666, 111.12135314941406, 11.229999542236328)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker02_0002"
+            {
+                double3 xformOp:translate = (15.339680671691895, 97.53375244140625, -13.259485244750977)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker02_0004"
+            {
+                double3 xformOp:translate = (-30.29180335998535, 99.42306518554688, -14.668188095092773)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker03_0001"
+            {
+                double3 xformOp:translate = (10.98796558380127, 103.42578125, 24.74339485168457)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker03_0002"
+            {
+                double3 xformOp:translate = (38.64829635620117, 102.78083801269531, -8.263984680175781)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker03_0003"
+            {
+                double3 xformOp:translate = (2.507448434829712, 104.49861145019531, 12.673332214355469)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker03_0004"
+            {
+                double3 xformOp:translate = (-1.6110155582427979, 104.33625793457031, 18.34184455871582)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle01_0001"
+            {
+                double3 xformOp:translate = (-2.2161567211151123, 102.06974029541016, -35.985443115234375)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle01_0002"
+            {
+                double3 xformOp:translate = (25.91442108154297, 102.09856414794922, -31.084383010864258)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0001"
+            {
+                double3 xformOp:translate = (35.501800537109375, 100.40640258789062, -29.24655532836914)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0002"
+            {
+                double3 xformOp:translate = (-21.52482032775879, 100.41024017333984, -35.696109771728516)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0003"
+            {
+                double3 xformOp:translate = (-29.092330932617188, 100.41944885253906, -36.1561279296875)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle03_0001"
+            {
+                double3 xformOp:translate = (3.8808751106262207, 103.21874237060547, -37.80192947387695)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle03_0002"
+            {
+                double3 xformOp:translate = (-14.737332344055176, 103.2574234008789, -35.43593215942383)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle03_0003"
+            {
+                double3 xformOp:translate = (-7.979593753814697, 103.24971771240234, -35.37522888183594)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_magnetic_stirrer01_0001"
+            {
+                double3 xformOp:translate = (-13.947311401367188, 102.1237564086914, 11.535591125488281)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0001"
+            {
+                double3 xformOp:translate = (-45.24799346923828, 101.79977416992188, -32.800025939941406)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0004"
+            {
+                double3 xformOp:translate = (-89.90302276611328, 102.45020294189453, -18.8819522857666)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0005"
+            {
+                double3 xformOp:translate = (-79.77478790283203, 102.0846176147461, -33.01064682006836)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0006"
+            {
+                double3 xformOp:translate = (-96.22557067871094, 103.43606567382812, -42.68368148803711)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0022"
+            {
+                double3 xformOp:translate = (-73.33024597167969, 101.34031677246094, -41.76024627685547)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_clip01_0003"
+            {
+                double3 xformOp:translate = (-79.62183380126953, 103.5932846069336, -24.759267807006836)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_mug_coffee02_0001"
+            {
+                double3 xformOp:translate = (-116.83313751220703, 99.60096740722656, -24.962167739868164)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notea02_0004"
+            {
+                double3 xformOp:translate = (-124.84265899658203, 169.0697479248047, -11.71459674835205)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noteb02_0002"
+            {
+                double3 xformOp:translate = (-70.163818359375, 139.4290008544922, -14.1220064163208)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef01_0003"
+            {
+                double3 xformOp:translate = (-116.10163116455078, 121.83818054199219, -11.736690521240234)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef03_0002"
+            {
+                double3 xformOp:translate = (-87.43680572509766, 106.43830871582031, -29.099573135375977)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef03_0003"
+            {
+                double3 xformOp:translate = (-119.81439208984375, 108.7281723022461, -7.041813850402832)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef08_0001"
+            {
+                double3 xformOp:translate = (-121.385498046875, 104.35840606689453, 27.271299362182617)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef10_0001"
+            {
+                double3 xformOp:translate = (-121.03339385986328, 106.26094818115234, 32.87527847290039)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noteh02_0001"
+            {
+                double3 xformOp:translate = (-60.23480987548828, 111.68716430664062, -19.701614379882812)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notek01_0003"
+            {
+                double3 xformOp:translate = (-112.7322006225586, 117.17919158935547, -17.162656784057617)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noten01_0001"
+            {
+                double3 xformOp:translate = (-12.532242774963379, 105.12226867675781, 17.708770751953125)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_cabling02_0001"
+            {
+                double3 xformOp:translate = (183.5149383544922, 2411.906494140625, -115.87495422363281)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_lightmeter01_0001"
+            {
+                double3 xformOp:translate = (-76.57872772216797, 98.95793151855469, -0.6793739795684814)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_powerpoint01_0001"
+            {
+                double3 xformOp:translate = (-75.32872772216797, 105.19361114501953, -44.744598388671875)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_crayon_box01_0001"
+            {
+                double3 xformOp:translate = (33.36103057861328, 102.5545883178711, 23.983867645263672)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_notepad01_0001"
+            {
+                double3 xformOp:translate = (35.5706901550293, 102.7070541381836, 33.45351028442383)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil01_0004"
+            {
+                double3 xformOp:translate = (-116.62693786621094, 103.35533905029297, -24.66701316833496)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil01_0008"
+            {
+                double3 xformOp:translate = (-107.95276641845703, 103.72542572021484, -18.972267150878906)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil02_0003"
+            {
+                double3 xformOp:translate = (-117.04827117919922, 104.4544906616211, -26.470523834228516)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil03_0003"
+            {
+                double3 xformOp:translate = (15.157034873962402, 103.66452026367188, 26.99704933166504)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil03_0005"
+            {
+                double3 xformOp:translate = (-115.7337875366211, 102.2000961303711, -27.274396896362305)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_set_square01_0001"
+            {
+                double3 xformOp:translate = (24.18145751953125, 103.22389221191406, 22.05373191833496)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0054"
+            {
+                double3 xformOp:translate = (39.03959274291992, 102.89904022216797, 11.78139877319336)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0055"
+            {
+                double3 xformOp:translate = (37.800209045410156, 102.9151840209961, -0.7677745819091797)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0056"
+            {
+                double3 xformOp:translate = (14.265334129333496, 102.9962158203125, 3.262460231781006)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0057"
+            {
+                double3 xformOp:translate = (22.01716423034668, 102.9732894897461, 10.480957984924316)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0059"
+            {
+                double3 xformOp:translate = (-115.73847198486328, 102.76673889160156, -41.44150924682617)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0060"
+            {
+                double3 xformOp:translate = (-129.95130920410156, 102.85661315917969, -39.60784912109375)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0062"
+            {
+                double3 xformOp:translate = (-131.61204528808594, 102.99365997314453, -30.28334617614746)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screwdriver01_0006"
+            {
+                double3 xformOp:translate = (-60.12568664550781, 160.9453582763672, -24.43397331237793)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screwdriver02_0002"
+            {
+                double3 xformOp:translate = (-62.56109619140625, 110.6492691040039, -31.420555114746094)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screwdriver03_0002"
+            {
+                double3 xformOp:translate = (-65.14800262451172, 109.50450897216797, -31.602588653564453)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0022"
+            {
+                double3 xformOp:translate = (41.37961959838867, 102.8892593383789, -1.9770991802215576)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0023"
+            {
+                double3 xformOp:translate = (-112.13033294677734, 102.80135345458984, -42.67375564575195)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0024"
+            {
+                double3 xformOp:translate = (-104.61988830566406, 102.83808898925781, -39.70570755004883)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_wrench_combination02_0001"
+            {
+                double3 xformOp:translate = (-45.63294219970703, 132.1024627685547, -9.032325744628906)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_wrench_combination04_0002"
+            {
+                double3 xformOp:translate = (-43.037010192871094, 131.18185424804688, -3.053407907485962)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "benchtop03"
+        {
+            over "chemistry_beaker01_0002"
+            {
+                double3 xformOp:translate = (115.2117919921875, 99.1766128540039, 22.18364715576172)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0009"
+            {
+                double3 xformOp:translate = (214.36830139160156, 101.15892028808594, -31.74054718017578)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0010"
+            {
+                double3 xformOp:translate = (206.04315185546875, 101.19801330566406, -31.851896286010742)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notea02_0005"
+            {
+                double3 xformOp:translate = (160.5655975341797, 145.15370178222656, -15.895332336425781)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notea02_0006"
+            {
+                double3 xformOp:translate = (204.4385986328125, 146.03268432617188, -11.874208450317383)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noteb03_0004"
+            {
+                double3 xformOp:translate = (166.36431884765625, 134.8185272216797, -18.40304946899414)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef01_0004"
+            {
+                double3 xformOp:translate = (213.10894775390625, 106.21550750732422, -12.729233741760254)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notef03_0004"
+            {
+                double3 xformOp:translate = (207.41220092773438, 105.88700103759766, -9.694965362548828)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notek01_0004"
+            {
+                double3 xformOp:translate = (217.3280487060547, 106.61640930175781, -17.811458587646484)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_rolled02_0001"
+            {
+                double3 xformOp:translate = (190.93701171875, 95.06886291503906, -22.145456314086914)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_oscilloscope01_0001"
+            {
+                double3 xformOp:translate = (152.5371856689453, 96.46695709228516, 20.342426300048828)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_portable_tv01_0001"
+            {
+                double3 xformOp:translate = (153.2899932861328, 104.71117401123047, 24.799999237060547)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_tesla_coil01_0001"
+            {
+                double3 xformOp:translate = (201.37460327148438, 97.0653076171875, 17.664440155029297)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "electronics_wire_spool01_0001"
+            {
+                double3 xformOp:translate = (129.88999938964844, 106.93326568603516, 3.450000047683716)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_paper01_0001"
+            {
+                double3 xformOp:translate = (94.11907958984375, 99.77095031738281, -5.4231719970703125)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil01_0002"
+            {
+                double3 xformOp:translate = (106.31046295166016, 102.70867156982422, 35.58753204345703)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil01_0009"
+            {
+                double3 xformOp:translate = (221.41822814941406, 104.43728637695312, -19.99078369140625)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil02_0001"
+            {
+                double3 xformOp:translate = (49.16332244873047, 103.03668212890625, 30.281770706176758)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_pencil03_0001"
+            {
+                double3 xformOp:translate = (102.64436340332031, 103.62388610839844, 28.675390243530273)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_protractor_box01_0001"
+            {
+                double3 xformOp:translate = (127.5545654296875, 103.095703125, 35.124263763427734)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_set_square02_0001"
+            {
+                double3 xformOp:translate = (86.685302734375, 102.6672592163086, -1.0488373041152954)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_slide_rule01_0001"
+            {
+                double3 xformOp:translate = (126.09906768798828, 102.0858383178711, 31.61104965209961)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_pliers01_0002"
+            {
+                double3 xformOp:translate = (103.69815826416016, 113.20954895019531, 5.27130126953125)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0063"
+            {
+                double3 xformOp:translate = (103.12281799316406, 102.74444580078125, 12.173935890197754)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0064"
+            {
+                double3 xformOp:translate = (122.45258331298828, 102.6843032836914, 10.98397159576416)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0065"
+            {
+                double3 xformOp:translate = (118.04963684082031, 102.4388656616211, -42.419960021972656)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0066"
+            {
+                double3 xformOp:translate = (118.26261138916016, 102.6842269897461, 6.992413520812988)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0067"
+            {
+                double3 xformOp:translate = (120.73246002197266, 102.67980194091797, 7.702520847320557)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_screw01_0073"
+            {
+                double3 xformOp:translate = (163.9376983642578, 102.46647644042969, 26.035017013549805)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0025"
+            {
+                double3 xformOp:translate = (99.22960662841797, 102.69744873046875, -9.186853408813477)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0026"
+            {
+                double3 xformOp:translate = (105.13978576660156, 102.482421875, -38.874366760253906)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_washer01_0028"
+            {
+                double3 xformOp:translate = (144.11932373046875, 102.5423583984375, 29.703819274902344)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "loose"
+        {
+            over "decor_paper_noteb03_0002"
+            {
+                double3 xformOp:translate = (207.964111328125, 121.00897979736328, 89.88643646240234)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_paper01_0003"
+            {
+                double3 xformOp:translate = (159.34515380859375, 138.14474487304688, 14.583953857421875)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "stationary_paper01_0004"
+            {
+                double3 xformOp:translate = (178.42987060546875, 130.66607666015625, 7.044595241546631)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf01"
+        {
+            over "chemistry_beaker_rack01_0005"
+            {
+                double3 xformOp:translate = (101.84093475341797, 136.2366485595703, -15.237741470336914)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_beaker_rack01_0011"
+            {
+                double3 xformOp:translate = (81.35641479492188, 132.79248046875, 13.63372802734375)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0009"
+            {
+                double3 xformOp:translate = (114.59037780761719, 246.49838256835938, 36.36450958251953)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0010"
+            {
+                double3 xformOp:translate = (107.42710876464844, 258.54443359375, 33.35563659667969)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0011"
+            {
+                double3 xformOp:translate = (95.60957336425781, 212.5137176513672, 67.74776458740234)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0012"
+            {
+                double3 xformOp:translate = (81.99717712402344, 257.69580078125, 33.16386032104492)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0013"
+            {
+                double3 xformOp:translate = (115.34954833984375, 278.9158630371094, 17.461421966552734)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0014"
+            {
+                double3 xformOp:translate = (100.0775375366211, 276.56268310546875, 17.032167434692383)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0015"
+            {
+                double3 xformOp:translate = (90.42694091796875, 277.6827087402344, 15.190028190612793)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0016"
+            {
+                double3 xformOp:translate = (98.16483306884766, 301.26959228515625, 20.05840301513672)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube01_0017"
+            {
+                double3 xformOp:translate = (82.88997650146484, 280.0859069824219, 31.00012969970703)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0015"
+            {
+                double3 xformOp:translate = (113.36273956298828, 240.0911407470703, 21.834667205810547)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0016"
+            {
+                double3 xformOp:translate = (116.57403564453125, 262.4797668457031, 12.901754379272461)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0017"
+            {
+                double3 xformOp:translate = (99.271484375, 240.16110229492188, 22.062267303466797)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube02_0018"
+            {
+                double3 xformOp:translate = (88.00875091552734, 236.76486206054688, 21.45010757446289)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0013"
+            {
+                double3 xformOp:translate = (114.45149993896484, 341.9642333984375, 29.95524787902832)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0014"
+            {
+                double3 xformOp:translate = (103.14816284179688, 352.0955505371094, 26.497072219848633)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0015"
+            {
+                double3 xformOp:translate = (94.4186782836914, 347.84979248046875, 33.4295539855957)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0016"
+            {
+                double3 xformOp:translate = (98.86563873291016, 352.6974792480469, 29.27597427368164)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0017"
+            {
+                double3 xformOp:translate = (116.0828628540039, 340.6335144042969, 16.283275604248047)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0018"
+            {
+                double3 xformOp:translate = (111.13031005859375, 344.0960998535156, 17.77717399597168)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0019"
+            {
+                double3 xformOp:translate = (88.99932098388672, 346.86517333984375, 15.772454261779785)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0020"
+            {
+                double3 xformOp:translate = (106.86722564697266, 347.0690612792969, 17.261306762695312)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_test_tube03_0021"
+            {
+                double3 xformOp:translate = (81.15826416015625, 345.2242736816406, 21.47603988647461)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf03"
+        {
+            over "book_magazine01_0001"
+            {
+                double3 xformOp:translate = (52.40235137939453, 179.7442169189453, 27.899816513061523)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "book_magazine01_0002"
+            {
+                double3 xformOp:translate = (62.264320373535156, 248.60113525390625, 9.006410598754883)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "books_magazines02_0001"
+            {
+                double3 xformOp:translate = (64.45794677734375, 225.96224975585938, 9.312630653381348)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notec02_0001"
+            {
+                double3 xformOp:translate = (38.979740142822266, 619.8766479492188, 19.95224952697754)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf04"
+        {
+            over "electronics_ham_microphone01_0002"
+            {
+                double3 xformOp:translate = (71.19022369384766, 127.20657348632812, 31.656200408935547)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf05"
+        {
+            over "tool_power_cable02_0002"
+            {
+                double3 xformOp:translate = (1219.1878662109375, 155.12171936035156, -9.997041702270508)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_retro_plug01_0002"
+            {
+                double3 xformOp:translate = (44.81782913208008, 865.2694091796875, -12.799680709838867)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf06"
+        {
+            over "books_encyclopedias01_0008"
+            {
+                double3 xformOp:translate = (1.7809221744537354, 116.9405517578125, 22.666284561157227)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "books_encyclopedias01_0009"
+            {
+                double3 xformOp:translate = (15.528820037841797, 115.67510986328125, 7.548724174499512)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_notea02_0001"
+            {
+                double3 xformOp:translate = (-3.4732437133789062, 304.2310791015625, 36.11940002441406)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "decor_paper_noted01_0001"
+            {
+                double3 xformOp:translate = (2.9913575649261475, 434.8285827636719, 23.15226173400879)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf07"
+        {
+            over "chemistry_beaker02_0007"
+            {
+                double3 xformOp:translate = (-6.042557239532471, 210.76272583007812, 9.935626029968262)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle01_0006"
+            {
+                double3 xformOp:translate = (3.664355516433716, 304.74212646484375, -9.158426284790039)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle01_0008"
+            {
+                double3 xformOp:translate = (-19.6785945892334, 305.3232421875, -3.626826047897339)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0004"
+            {
+                double3 xformOp:translate = (17.402843475341797, 270.9322509765625, 1.5450785160064697)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0005"
+            {
+                double3 xformOp:translate = (-1.0346839427947998, 272.14202880859375, 1.4998557567596436)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle02_0007"
+            {
+                double3 xformOp:translate = (-10.818984031677246, 267.1013488769531, -6.352626800537109)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle03_0006"
+            {
+                double3 xformOp:translate = (-6.958094596862793, 372.539794921875, 2.741237163543701)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "chemistry_bottle03_0008"
+            {
+                double3 xformOp:translate = (-1.1070219278335571, 368.1109619140625, -5.198493003845215)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+        over "workbench_shelf10"
+        {
+            over "electronics_wire_spool02_0004"
+            {
+                double3 xformOp:translate = (-77.50909423828125, 682.77685546875, 11.640365600585938)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+            over "tool_power_cord01_0003"
+            {
+                double3 xformOp:translate = (-65.55168151855469, 237.7473907470703, 13.123565673828125)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+}

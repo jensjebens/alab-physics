@@ -5,13 +5,25 @@
 
 over "root"
 {
-    over "GEO_PROXY"
+    over "structure_base01_0001"
     {
-        over "mesh" (
+        over "instancer"
+    {
+        over "Prototypes"
+    {
+        over "structure_brick01"
+    {
+        over "GEO"
+    {
+        over "brick01_M_geo" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
+            uniform token physics:approximation = "convexDecomposition"
         }
+    }
+    }
+    }
+    }
     }
 }

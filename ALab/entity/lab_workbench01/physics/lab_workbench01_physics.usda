@@ -5,13 +5,28 @@
 
 over "root"
 {
-    over "GEO_PROXY"
+    over "shelf01"
     {
-        over "Instanced_Proxy_Geo" (
+        over "vegetation_bonsai01_0001"
+    {
+        over "SPRUCE"
+    {
+        over "Trunk"
+    {
+        over "vegetation_bonsai_trunk01"
+    {
+        over "GEO"
+    {
+        over "vegetation_bonsai_trunk01_base_geo" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
+            uniform token physics:approximation = "convexDecomposition"
         }
+    }
+    }
+    }
+    }
+    }
     }
 }

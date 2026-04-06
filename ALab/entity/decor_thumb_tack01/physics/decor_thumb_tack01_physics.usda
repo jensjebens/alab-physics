@@ -4,16 +4,16 @@
 )
 
 over "root" (
-    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+    
 )
 {
-    over "GEO_PROXY"
+    over "GEO"
     {
-        over "mesh" (
+        over "pin_M_geo" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
+            uniform token physics:approximation = "convexDecomposition"
         }
     }
 }

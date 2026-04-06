@@ -7,19 +7,13 @@ over "root" (
     prepend apiSchemas = ["PhysicsRigidBodyAPI"]
 )
 {
-    over "GEO_PROXY"
+    over "GEO"
     {
-        over "transparent_mesh" (
+        over "jar03_M_geo" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
-        }
-        over "mesh" (
-            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
-        )
-        {
-            uniform token physics:approximation = "convexHull"
+            uniform token physics:approximation = "convexDecomposition"
         }
     }
 }

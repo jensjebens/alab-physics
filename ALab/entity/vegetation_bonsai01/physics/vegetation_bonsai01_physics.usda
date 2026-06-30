@@ -4,9 +4,10 @@
 )
 
 over "root" (
-    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
 )
 {
+    float physics:density = 0.001
     over "GEO_PROXY"
     {
         over "Instanced_Proxy_Geo" (

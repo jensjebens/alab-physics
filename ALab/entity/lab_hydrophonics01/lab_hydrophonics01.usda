@@ -2,7 +2,6 @@
 (
     defaultPrim = "root"
     subLayers = [
-        @physics/lab_hydrophonics01_physics.usda@,
         @assembly/lab_hydrophonics01_assembly.usda@
     ]
     upAxis = "Y"

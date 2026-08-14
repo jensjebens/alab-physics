@@ -8,6 +8,7 @@ over "root" (
 )
 {
     float physics:density = 0.001
+
     over "GEO_PROXY"
     {
         over "Instanced_Proxy_Geo" (
@@ -17,4 +18,100 @@ over "root" (
             uniform token physics:approximation = "convexHull"
         }
     }
+
+    over "SPRUCE"
+    {
+        over "Trunk"
+        {
+            over "vegetation_bonsai_trunk01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+        }
+
+        over "Generation1"
+        {
+            over "Prototypes"
+            {
+                over "vegetation_bonsai_branch01"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_branch02"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_branch03"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+            }
+        }
+
+        over "Generation2"
+        {
+            over "Prototypes"
+            {
+                over "vegetation_bonsai_twig01"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_twig02"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_twig03"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+            }
+        }
+
+        over "Generation3"
+        {
+            over "Prototypes"
+            {
+                over "vegetation_bonsai_branch01"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_branch02"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_branch03"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+            }
+        }
+
+        over "Generation4"
+        {
+            over "Prototypes"
+            {
+                over "vegetation_bonsai_twig01"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_twig02"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+
+                over "vegetation_bonsai_twig03"
+                {
+                    bool physics:rigidBodyEnabled = 0
+                }
+            }
+        }
+    }
 }
+

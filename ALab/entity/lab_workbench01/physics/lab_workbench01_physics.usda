@@ -1,0 +1,409 @@
+#usda 1.0
+(
+    defaultPrim = "root"
+)
+
+# Environment-level physics overrides for the lab_workbench01 assembly.
+#
+# Physics PROPERTIES (RigidBodyAPI / CollisionAPI / MassAPI / density) are
+# authored once per setpiece in each setpiece's own physics layer and are
+# therefore shared by every instance of that setpiece. This layer holds
+# per-INSTANCE behavioural overrides for THIS environment only: it targets the
+# instance prim paths under /root and is the strongest subLayer of
+# lab_workbench01.usda, so its opinions win over the referenced setpieces
+# without disturbing the shared prototypes.
+#
+# Convention for entries: target the instance prim (instanceable boundary) by
+# its /root/<group>/<instance> path and author the override attribute directly.
+#   - kinematic body (collides, but the sim never moves it):
+#         bool physics:kinematicEnabled = 1
+#   - lift to avoid start-of-sim interpenetration: add/adjust the xformOp on
+#     the instance (authored here so it stays per-instance).
+
+over "root"
+{
+    # The workbench table itself: everything rests on it, so it must not fall.
+    over "workbench01"
+    {
+        over "furniture_workbench01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        # Tier-5 concave items on the bench: frozen rather than convex-
+        # decomposed (their hull collision is cheap to ignore once static).
+        over "benchtop01"
+        {
+            over "decor_book_open01_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            # Lifted +1 Y (parent is axis-aligned, so this overrides only the
+            # translate op's Y; rotate/scale/order preserved from the asset).
+            over "tool_oxy_tank01_0001"
+            {
+                double3 xformOp:translate = (-157.89905370996877, 101.05720492019668, -28.656234315044937)
+            }
+
+            # Moved +15 Z off the oxy-tank base (it was wobbling the tank).
+            over "tool_screw01_0058"
+            {
+                double3 xformOp:translate = (-162.2524705588889, 100.69871448718742, -3.159284536812322)
+            }
+
+            # Vertically-placed paper note (stuck to an object): kinematic.
+            over "decor_paper_notef02_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            # Deactivated: removed from the scene (composition-pruned).
+            over "decor_pitch_experiment01_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_notef06_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_notef07_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_notef09_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_notea02_0002" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_noteb03_0003" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_noteo01_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "tool_retro_plug02_0002" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_glass01_0001" (
+                active = false
+            )
+            {
+            }
+        }
+
+        over "benchtop02"
+        {
+            over "decor_foam_hand01_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "tool_wrench_combination02_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "tool_wrench_combination04_0002"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            # Beaker racks: kinematic so their triangle-mesh holes hold the tubes.
+            over "chemistry_beaker_rack01_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "chemistry_beaker_rack01_0002"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            # Vertically-placed paper note (stuck to an object): kinematic.
+            over "decor_paper_notef03_0002"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            # Deactivated: removed from the scene (composition-pruned).
+            over "decor_paper_notef08_0001" (
+                active = false
+            )
+            {
+            }
+
+            over "decor_paper_notef10_0001" (
+                active = false
+            )
+            {
+            }
+        }
+
+        over "benchtop03"
+        {
+            over "tool_pliers01_0002"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "chemistry_beaker_rack01_0004"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+        }
+
+        over "workbench_shelf01"
+        {
+            over "chemistry_beaker_rack01_0005"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "chemistry_beaker_rack01_0006"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+
+            over "chemistry_beaker_rack01_0011"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+        }
+
+        over "workbench_shelf09"
+        {
+            over "decor_board_games01_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+        }
+
+        over "workbench_shelf12"
+        {
+            over "tool_garden_hose01_0002"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+        }
+
+        # Vertically-placed paper note directly under workbench01: kinematic.
+        over "decor_paper_notea03_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "workbench_shelf06"
+        {
+            over "decor_paper_noted01_0001"
+            {
+                bool physics:kinematicEnabled = 1
+            }
+        }
+    }
+
+    # Camera rig (camera + tripod head + c-stand clamp): a fixed mounted rig.
+    over "camera01"
+    {
+        over "electronics_camera02_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_tripod_head01_0002"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_cstand_clamp01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+    }
+
+    # The stool / bench seat.
+    over "floor_dressing01"
+    {
+        over "furniture_bench_seat01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+    }
+
+    # Wall-mounted entities (power points, the shelf L-bracket, the hanging
+    # toy, and the wall cabling): fixed to the wall, must not drop.
+    over "wall_dressing01"
+    {
+        over "electronics_powerpoint01_0002"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_powerpoint01_0003"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_powerpoint01_0004"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_powerpoint01_0005"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_powerpoint01_0006"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_powerpoint01_0007"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "electronics_cabling03_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_lbracket02_14"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "toy_curly_surgery_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+    }
+
+    # Shelf 01: the shelving unit and its mounting L-brackets are fixtures
+    # (kinematic); the items on the shelf stay dynamic and settle. The whole
+    # group is raised +1 Y (these Xform groups have identity rotation, so a
+    # parent-space translate is exactly +1 world Y) to clear interpenetration
+    # at sim start.
+    over "shelf01"
+    {
+        float3 xformOp:translate = (0, 1, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        over "furniture_shelving01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_lbracket01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_lbracket01_2"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        # Tier-5 concave items on shelf 01: frozen. The bonsai's top instance
+        # is its physics root body; if its colliderless sub-bodies still drift
+        # in-sim, they'll need freezing too (revisit after PhysX test).
+        over "vegetation_bonsai01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_book_open02_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        # Vertically-placed paper notes (stuck to objects/walls): kinematic.
+        over "decor_paper_notea01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_paper_notec02_0002"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_paper_noteb01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_paper_notef08_0002"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "decor_paper_notef06_0002"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+    }
+
+    # Shelf 02: shelving unit, mounting L-brackets, and the wall blackboard are
+    # fixtures (kinematic); shelf items stay dynamic. Group raised +1 Y.
+    over "shelf02"
+    {
+        float3 xformOp:translate = (0, 1, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        over "furniture_shelving01_0004"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_lbracket01_7"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_lbracket01_8"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        over "furniture_blackboard01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        # Tier-5 concave item on shelf 02: frozen.
+        over "decor_helmet_head01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+
+        # Vertically-placed paper note (stuck to an object): kinematic.
+        over "decor_paper_notei01_0001"
+        {
+            bool physics:kinematicEnabled = 1
+        }
+    }
+}

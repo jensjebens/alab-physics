@@ -14,7 +14,12 @@ over "root" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
-            uniform token physics:approximation = "convexHull"
+            # Triangle mesh (exact holes) — valid because the rack is kinematic
+            # (see env-layer overrides). SDF was tried for a dynamic rack but
+            # this ovphysx build silently ignores approximation="sdf" (no cook,
+            # no collider -> rack + tubes free-fell), so we're back to the
+            # known-good kinematic + none.
+            uniform token physics:approximation = "none"
         }
     }
 }

@@ -4,25 +4,165 @@
 )
 
 over "root" (
-    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
 )
 {
-    over "instancer"
+    float physics:density = 0.001
+
+    over "proxyGeo"
     {
-        over "Prototypes"
-    {
-        over "proc_dev_circuit_buzzer01"
-    {
-        over "GEO"
-    {
-        over "buzzer01_M_geo" (
+        over "mesh_0" (
             prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI"]
         )
         {
             uniform token physics:approximation = "convexHull"
         }
     }
-    }
-    }
+
+    over "instancer"
+    {
+        over "Prototypes"
+        {
+            over "proc_dev_circuit_buzzer01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_buzzer02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_capacitor01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_capacitor02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_capacitor03"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_diode01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_diode02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_diode03"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_diode04"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_diode05"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_fuse01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_fuse02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_motherboard_medium03"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor03"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor04"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor05"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor06"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor07"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor08"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor09"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_resistor10"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_solder01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_solder02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_solder03"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_tranformer01"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+
+            over "proc_dev_circuit_tranformer02"
+            {
+                bool physics:rigidBodyEnabled = 0
+            }
+        }
     }
 }
+

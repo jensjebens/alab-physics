@@ -2,7 +2,6 @@
 (
     defaultPrim = "root"
     subLayers = [
-        @physics/alab_set01_physics.usda@,
         @assembly/alab_set01_assembly.usda@
     ]
     upAxis = "Y"

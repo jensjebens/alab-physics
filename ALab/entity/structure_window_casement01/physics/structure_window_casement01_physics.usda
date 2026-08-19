@@ -3,9 +3,7 @@
     defaultPrim = "root"
 )
 
-over "root" (
-    prepend apiSchemas = ["PhysicsRigidBodyAPI"]
-)
+over "root"
 {
     over "GEO_PROXY"
     {
